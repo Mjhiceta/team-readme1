@@ -17,6 +17,13 @@ We are Grade 9 students working together on a Computer Science activity. We are 
 - GitHub
 - Visual Studio Code
 - Markdown
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM |
+| Wednesday | 3:00 PM |
+| Friday | 3:00 PM |
 
 
 ## Contact
