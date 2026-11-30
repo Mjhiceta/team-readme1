@@ -2,7 +2,7 @@
 
 ## About
 
-This repository is for our branching and merge conflict activity.
+We are Grade 9 students working together on a Computer Science activity.
 
 
 ## Members
