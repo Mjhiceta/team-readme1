@@ -12,12 +12,6 @@ We are Grade 9 students working together on a Computer Science activity. We are 
 | Martha Hiceta#1 | Student A | [@Mjhiceta] |
 | Martha Hiceta#2 | Student B | [@vy8mjkyrb4-sketch] |
 
-## Tools We Use
-
-- GitHub
-- Visual Studio Code
-- Markdown
-
 
 ## Contact
 
